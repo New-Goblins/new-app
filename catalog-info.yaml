@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: new-app
+  description: new-app - Node.js application
+  annotations:
+    github.com/project-slug: New-Goblins/new-app
+spec:
+  type: service
+  lifecycle: production
+  owner: user:guest
